@@ -1,4 +1,4 @@
-*(Under construction)* Follow these guidelines when creating a new symbol; current as of January 2016.
+Follow these guidelines when creating a new symbol; current as of January 2016.
 
 Each symbol will have 15 variants, grouped as follows:
 
@@ -6,7 +6,7 @@ Each symbol will have 15 variants, grouped as follows:
   * [32px](#32px)
   * [24px](#24px)
   * [16px](#16px)
-* Builder 6 total; two colors (Black and White) for each of these three sizes
+* Builder: 6 total; two colors (Black and White) for each of these three sizes
   * [24px](#24px-1)
   * [18px](#18px) 
   * [12px](#12px)
