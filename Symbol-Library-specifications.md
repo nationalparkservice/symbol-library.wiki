@@ -7,7 +7,7 @@ Each symbol will have 15 variants, grouped as follows:
   * [24px](#24px)
   * [16px](#16px)
 * Builder 6 total; two colors (Black and White) for each of these three sizes
-  * [24px](#builder-24px)
+  * [24px](#24px-1)
   * [18px](#18px) 
   * [12px](#12px)
 
@@ -62,7 +62,6 @@ Each symbol will have 15 variants, grouped as follows:
   * opacity for white, slate symbol: 50%
 
 ###Builder Symbols
-<a id="builder-24px">
 ####24px
 
 <img src="https://github.com/nationalparkservice/npmap-symbol-library/blob/gh-pages/symbol_specification_images/symbol-specifications_builder_24px.png" alt="symbol specification for 24px Builder symbol" height="400px" width="400px">
