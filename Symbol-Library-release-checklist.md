@@ -7,9 +7,11 @@ This is a rough overview for creating new releases to the symbol library, and up
     * New symbol releases: middle digit (0.**x**.0)
     * Major change releases: first digit (**x**.0.0) (Symbols removed, sprite scheme changed, among others)
     * Consistently use all three digits in each release (ex., "2.3.0", not "2.3")
-* (If applicable) Finalize artwork in .svg format
-  * Standalone versions: 3 sizes (16px, 24px, and 32px) for each of the three colors (black, white, and slate)
-  * Builder versions: 3 sizes (12px, 18px, and 24px) for both colors (black and white)
+* **For new symbols** Prepare artwork in .svg format. See [Symbol Library specifications](https://github.com/nationalparkservice/npmap-symbol-library/wiki/Symbol-Library-specifications) for more information.
+    * *section under construction*
+    * Post new designs to issue for internal (NPMap) feedback
+    * Add artwork to directories, but leave issue open. (But how will we know that we're ready to make the review document?)
+    * Once all artwork
 
 * Update repository
   * Pull down current repository
