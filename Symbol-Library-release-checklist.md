@@ -9,20 +9,20 @@ This is a rough overview for creating new releases to the symbol library, and up
     * Consistently use all three digits in each release (ex., "2.3.0", not "2.3")
 
 * **For new symbols** Prepare artwork in .svg format. See [Symbol Library specifications](https://github.com/nationalparkservice/npmap-symbol-library/wiki/Symbol-Library-specifications) for more information.
-    * *section under construction*
-    * Post new designs to issue for internal (NPMap) feedback
-    * Add artwork to directories, but leave issue open. (But how will we know that we're ready to make the review document?)
-    * Once all artwork
+    * For each release incorporating new artwork, a review document will need to be sent to HFC for review; verify one is active for your symbol's release 
+    * Post new designs as a comment to the symbol's issue for internal (NPMap) feedback
+    * Make modifications to artwork based on internal feedback, as necessary
+    * Add .svg artwork to builder and standalone directories, and close issue 
+    * Once all artwork is uploaded to the repo and their issues are closed, compile a .pdf of release's vector artwork and send it to HFC for review (see [this document](https://github.com/nationalparkservice/npmap-symbol-library/blob/gh-pages/symbol_specification_images/symbol-review-v2-2-0.pdf) for an example)
+    * Close the issue for the review document once sent
+    * For symbols that need editing based on feedback from HFC, reopen the issue
+    * Close remaining issues as artwork is finalized
 
 * Update repository
-  * Pull down current repository
-  * Create a new branch
-  * Add artwork to directories
   * Update package.json with new version number
-  * Update the npmap-symbol-library.json files in both the www/standalone and www/builder directories. Each symbol, grouped by color, need to be represented in these files to be rendered properly.
+  * Update the npmap-symbol-library.json files in both the www/standalone and www/builder directories. Each symbol, grouped by color, needs to be represented in these files to be rendered properly.
   * Run render.sh in the command line
-  * Add, commit, and push changes to the branch
-  * Merge the branch into gh-pages
+  * Add, commit, and push changes 
   * Create a new release with the appropriate tag
   * Update the readme [Changelog](https://github.com/nationalparkservice/npmap-symbol-library#changelog) with new release; link to issues tied to the milestone. Example for Release 2.1.0: `https://github.com/nationalparkservice/npmap-symbol-library/issues?q=is%3Aclosed+milestone%3A%22Release+2.1.0%22`
 
