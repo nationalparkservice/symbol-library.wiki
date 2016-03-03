@@ -1,6 +1,6 @@
 Follow these guidelines when creating a new symbol; current as of January 2016.
 
-Each symbol will have 15 variants, grouped as follows:
+Each symbol will have 16 variants, grouped as follows:
 
 * Standalone: 9 total; three colors (Black, White, and Slate) for each of these three sizes
   * [32px](#32px)
@@ -10,6 +10,7 @@ Each symbol will have 15 variants, grouped as follows:
   * [24px](#24px-1)
   * [18px](#18px) 
   * [12px](#12px)
+* Mobile: 1 [(white, 20px)](#20px)
 
 ###Standalone Symbols
 ####32px
@@ -93,3 +94,14 @@ Each symbol will have 15 variants, grouped as follows:
   * white symbol fill: #ffffff
 * **c** top left position (square symbols): 2,1
 * **d** centroid x,y: 6.5,5.5
+
+###Mobile Symbol
+####20px
+
+<img src="https://github.com/nationalparkservice/npmap-symbol-library/blob/gh-pages/symbol_specification_images/symbol-specifications_builder_12px.png" alt="symbol specification for 12px Builder symbol" height="400px" width="400px">
+
+* **a** artboard dimensions: 20px x 20px
+* **b** maximum symbol area: 20px x 20px
+* symbol fill: #ffffff
+* **c** top left position (square symbols): 0,0
+* **d** centroid x,y: 10,10
