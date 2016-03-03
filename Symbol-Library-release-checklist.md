@@ -19,6 +19,7 @@ This is a rough overview for creating new releases to the symbol library, and up
     * Close remaining issues as artwork is finalized
 
 * Update repository
+  * Currently, rendering for mobile pngs happens separately until render.sh is modified. (More details pending.)
   * Update package.json with new version number
   * Update the npmap-symbol-library.json files in both the www/standalone and www/builder directories. Each symbol, grouped by color, needs to be represented in these files to be rendered properly.
   * Run render.sh in the command line
