@@ -98,10 +98,9 @@ Each symbol will have 16 variants, grouped as follows:
 ###Mobile Symbol
 ####20px
 
-<img src="https://github.com/nationalparkservice/npmap-symbol-library/blob/gh-pages/symbol_specification_images/symbol-specifications_builder_12px.png" alt="symbol specification for 12px Builder symbol" height="400px" width="400px">
+<img src="https://github.com/nationalparkservice/npmap-symbol-library/blob/gh-pages/symbol_specification_images/symbol-specifications_mobile_20px.png" alt="symbol specification for 20px Mobile symbol" height="400px" width="400px">
 
-* **a** artboard dimensions: 20px x 20px
-* **b** maximum symbol area: 20px x 20px
+* **a** artboard dimensions and maximum symbol area: 20px x 20px
 * symbol fill: #ffffff
 * **c** top left position (square symbols): 0,0
 * **d** centroid x,y: 10,10
