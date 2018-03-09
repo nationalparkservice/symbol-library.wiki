@@ -8,28 +8,32 @@ This is a rough overview for creating new releases to the symbol library, and up
     * Major change releases: first digit (**x**.0.0) (Symbols removed, sprite scheme changed, among others)
     * Consistently use all three digits in each release (ex., "2.3.0", not "2.3")
 
-* **For new symbols** Prepare artwork in .svg format. See [Symbol Library specifications](https://github.com/nationalparkservice/npmap-symbol-library/wiki/Symbol-Library-specifications) for more information.
-    * For each release incorporating new artwork, a review document will need to be sent to HFC for review; verify one is active for your symbol's release 
-    * Post new designs as a comment to the symbol's issue for internal (NPMap) feedback
-    * Make modifications to artwork based on internal feedback, as necessary
-    * Add .svg artwork to builder and standalone directories, and close issue 
-    * Once all artwork is uploaded to the repo and their issues are closed, compile a .pdf of release's vector artwork and send it to HFC for review (see [this document](https://github.com/nationalparkservice/npmap-symbol-library/blob/gh-pages/symbol_specification_images/symbol-review-v2-2-0.pdf) for an example)
-    * Close the issue for the review document once sent
-    * For symbols that need editing based on feedback from HFC, reopen the issue
-    * Close remaining issues as artwork is finalized
+* **For new symbols** 
+    * Prepare artwork in .svg format. At this stage, create just the black variants at the three sizes. See [Symbol Library specifications](https://github.com/nationalparkservice/npmap-symbol-library/wiki/Symbol-Library-specifications) for more information. 
+    * Send draft vector artwork to HFC for review (Jake C. can provide you with contact information). PDFs or simple webpages are both possibilities.
+    * Make revisions as necessary; iterate until all parties are satisfied with the artwork.
+    * Create white variants from black artwork. For large numbers of symbols, you can bulk edit SVGs using a text editor like Sublime or Atom, and rename them using commands in Terminal.
+    * Add .svg artwork standalone directory, and close issues. 
+    * For symbols used in mobile apps:
+         * Open each white 22px variant in Illustrator.
+         * For each symbol, Export for Screens (Cmd + Option + E) and save as .png, transparency maintained, at three scale formats (1x, 2x, and 3x)
+         * Naming convention for mobile symbols: `airport.png`, `airport@2x.png`, `airport@3x.png`
+         * Upload PNGs to the NPMap production server, under the directory `projects/places-mobile/icons`
 
 * Update repository
-  * Currently, rendering for mobile pngs happens separately until render.sh is modified. (More details pending.)
   * Update package.json with new version number
-  * Update the npmap-symbol-library.json files in both the www/standalone and www/builder directories. Each symbol, grouped by color, needs to be represented in these files to be rendered properly.
+  * Update the npmap-symbol-library.json file in the `www/standalone` directory. A separate entry for each piece of artwork (every size and both black and white variants for those sizes) needs to be represented in the file to be rendered properly. Ignore the `www/builder` directory, as artwork hasn't been added to it.
   * Run render.sh in the command line
   * Add, commit, and push changes 
   * Create a new release with the appropriate tag
   * Update the readme [Changelog](https://github.com/nationalparkservice/npmap-symbol-library#changelog) with new release; link to issues tied to the milestone. Example for Release 2.1.0: `https://github.com/nationalparkservice/npmap-symbol-library/issues?q=is%3Aclosed+milestone%3A%22Release+2.1.0%22`
 
-Open an issue on the npmap.js repository to update it with the latest symbol library release, and assign it to Nate. He'll do the following:
+*Deprecated procedure below. Do **not** update npmap.js; it should stay tied to v2.3.0.*
 
-* In npmap.js, update the symbol dependency in package.json with the latest version number.
+Open an issue on the npmap.js repository to update it with the latest symbol library release.
+
+In the npmap.js repo:
+* Update the symbol dependency in package.json with the latest version number.
 * Commit with a message along the following lines: "Bump symbol library to version x.x.x, fixes #xxx". #xxx references the issue created above.
 * Release a new version of npmap.js
 * In npmap-builder, update var npmapjsVersion = 'x.x.x' in app.js
