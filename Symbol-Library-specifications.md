@@ -1,71 +1,29 @@
-Follow these guidelines when creating a new symbol; current as of January 2016.
+Follow these guidelines when creating a new symbol; current as of March 2018.
 
-Each symbol will have 16 variants, grouped as follows:
+Each symbol will have 6 variants:
 
-* Standalone: 9 total; three colors (Black, White, and Slate) for each of these three sizes
-  * [32px](#32px)
-  * [24px](#24px)
-  * [16px](#16px)
-* Builder: 6 total; two colors (Black and White) for each of these three sizes
-  * [24px](#24px-1)
-  * [18px](#18px) 
-  * [12px](#12px)
-* Mobile: 1 [(white, 20px)](#20px)
+  * 14px black (example filename: `airport-black-14.svg`)
+  * 14px white (`airport-white-14.svg`)
+  * 22px black (`airport-black-22.svg`)
+  * 22px white (`airport-white-22.svg`)
+  * 30px black (`airport-black-30.svg`)
+  * 30px white (`airport-white-30.svg`)
 
-###Standalone Symbols
-####32px
+These are stored in the `src/standalone` directory in the repo. The pixel dimensions for each indicate the square dimensions for each symbol's artboard. Symbols typically use as much of the artboard as possible (as a result, they are best displayed over square placemarkers rather than round placemarkers, like circles and teardrops). Symbols that are wider than they are tall or taller than they are wide should be centered in the artboard. Review each design carefully in pixel preview to assure that artwork snaps to the pixel grid as much as possible and thereby avoids looking fuzzy/out of focus when viewed on screen at its native size. Save .svg artwork using Presentation Attributes and with the Responsive setting disabled.
 
-<img src="https://github.com/nationalparkservice/npmap-symbol-library/blob/gh-pages/symbol_specification_images/symbol-specifications_standalone_32px.png" alt="symbol specification diagram for 32px standalone symbol" height="400px" width="400px">
+*The following revisions to the symbol library have reduced the amount of artwork to create for each symbol from 16 to 6, which will dramatically reduce the workload for each symbol release:* 
 
-* **a** artboard dimensions: 32px x 32px
-* **b** maximum symbol area: 30px x 30px
-  * black symbol fill: #000000
-  * white symbol fill: #ffffff
-  * slate symbol fill: #e6e6e6
-* **c** first shadow: offset 1,1 from symbol; fill: #000000
-  * opacity for black symbol: 20%
-  * opacity for white, slate symbol: 75%
-* **d** second shadow: offset 2,2 from symbol; fill: #000000
-  * opacity for black symbol: 10%
-  * opacity for white, slate symbol: 50%
+* The symbol artwork currently used in NPMap Builder is in the process of being deprecated, and will eventually be replaced by the above "standalone" symbols. As a result artwork will not be developed at those specific dimensions moving forward. 94 symbols remain available for NPMap Builder; specifications for these legacy symbols can be found at the bottom of the document. 
+* Drop-shadows have been removed from standalone symbols.
+* Slate versions have been eliminated due to lack of use in Park Tiles Slate. 
+* Mobile applications now use the 22px white variant listed above instead of a separate 20px symbol.
 
+### Builder Symbols
 
-####24px
-
-<img src="https://github.com/nationalparkservice/npmap-symbol-library/blob/gh-pages/symbol_specification_images/symbol-specifications_standalone_24px.png" alt="symbol specification diagram for 24px standalone symbol" height="400px" width="400px">
-
-* **a** artboard dimensions: 24px x 24px
-* **b** maximum symbol area: 22px x 22px
-  * black symbol fill: #000000
-  * white symbol fill: #ffffff
-  * slate symbol fill: #e6e6e6
-* **c** first shadow: offset 1,1 from symbol; fill: #000000
-  * opacity for black symbol: 20%
-  * opacity for white, slate symbol: 75%
-* **d** second shadow: offset 2,2 from symbol; fill: #000000
-  * opacity for black symbol: 10%
-  * opacity for white, slate symbol: 50%
-
-####16px
-
-<img src="https://github.com/nationalparkservice/npmap-symbol-library/blob/gh-pages/symbol_specification_images/symbol-specifications_standalone_16px.png" alt="symbol specification diagram for 16px standalone symbol" height="400px" width="400px">
-
-* **a** artboard dimensions: 16px x 16px
-* **b** maximum symbol area: 14px x 14px
-  * black symbol fill: #000000
-  * white symbol fill: #ffffff
-  * slate symbol fill: #e6e6e6
-* **c** first shadow: offset 1,1 from symbol; fill: #000000
-  * opacity for black symbol: 20%
-  * opacity for white, slate symbol: 75%
-* **d** second shadow: offset 2,2 from symbol; fill: #000000
-  * opacity for black symbol: 10%
-  * opacity for white, slate symbol: 50%
-
-###Builder Symbols
-####24px
+#### 24px
 
 <img src="https://github.com/nationalparkservice/npmap-symbol-library/blob/gh-pages/symbol_specification_images/symbol-specifications_builder_24px.png" alt="symbol specification for 24px Builder symbol" height="400px" width="400px">
+
 * **a** artboard dimensions: 24px x 24px
 * **b** maximum symbol area: 17px x 17px
   * black symbol fill: #000000
@@ -73,7 +31,7 @@ Each symbol will have 16 variants, grouped as follows:
 * **c** top left position (square symbols): 4,3
 * **d** centroid x,y: 12.5,11.5
 
-####18px
+#### 18px
 
 <img src="https://github.com/nationalparkservice/npmap-symbol-library/blob/gh-pages/symbol_specification_images/symbol-specifications_builder_18px.png" alt="symbol specification for 18px Builder symbol" height="400px" width="400px">
 
@@ -84,7 +42,7 @@ Each symbol will have 16 variants, grouped as follows:
 * **c** top left position (square symbols): 3,2
 * **d** centroid x,y: 9.5,8.5
 
-####12px
+#### 12px
 
 <img src="https://github.com/nationalparkservice/npmap-symbol-library/blob/gh-pages/symbol_specification_images/symbol-specifications_builder_12px.png" alt="symbol specification for 12px Builder symbol" height="400px" width="400px">
 
@@ -94,13 +52,3 @@ Each symbol will have 16 variants, grouped as follows:
   * white symbol fill: #ffffff
 * **c** top left position (square symbols): 2,1
 * **d** centroid x,y: 6.5,5.5
-
-###Mobile Symbol
-####20px
-
-<img src="https://github.com/nationalparkservice/npmap-symbol-library/blob/gh-pages/symbol_specification_images/symbol-specifications_mobile_20px.png" alt="symbol specification for 20px Mobile symbol" height="400px" width="400px">
-
-* **a** artboard dimensions and maximum symbol area: 20px x 20px
-* symbol fill: #ffffff
-* **c** top left position (square symbols): 0,0
-* **d** centroid x,y: 10,10
